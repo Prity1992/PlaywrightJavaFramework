@@ -31,8 +31,8 @@ public class TestBase {
         } else if (browserName.equalsIgnoreCase("safari")) {
             browser = playwright.webkit().launch();
         } else {
-            browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
-
+//            browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            browser = playwright.chromium().launch();
         }
         page = browser.newPage();
         qa_URL = properties.getProperty(envName + ".baseurl");
